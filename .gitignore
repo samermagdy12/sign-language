@@ -1,0 +1,17 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Data and scratch models
+data/*
+!data/README.md
+checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,15 @@
+tensorflow>=2.19          # the models were saved with Keras 3.9
+keras>=3.9
+mediapipe==0.10.21        # the notebooks use the legacy mp.solutions API, which newer releases removed
+numpy<2                   # required by mediapipe 0.10.21
+opencv-python
+pandas
+scikit-learn
+scipy
+matplotlib
+seaborn
+joblib
+Pillow
+albumentations            # only for 00_prepare_dataset.ipynb
+arabic-reshaper           # only for the Arabic sentence demo in notebook 01
+python-bidi
