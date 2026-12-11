@@ -2,7 +2,8 @@
 
 The dataset is not stored in this repository.
 
-Download **ARSL-No-BackGround-V2** From Kaggle: https://www.kaggle.com/datasets/rabieelkharoua/arsl-no-background-v2 (Arabic sign-language letters, 31 classes) and extract it like this:
+Download **ARSL-No-BackGround-V2** From Kaggle: https://www.kaggle.com/datasets/rabieelkharoua/arsl-no-background-v2 
+(Arabic sign-language letters, 31 classes) and extract it like this:
 
 ```
 data/
